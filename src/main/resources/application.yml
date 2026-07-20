@@ -1,0 +1,4 @@
+air:
+    security:
+        jwt-secret: "VALUE"
+        expiration-millis: 3600000
